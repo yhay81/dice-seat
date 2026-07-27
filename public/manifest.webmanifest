@@ -1,0 +1,17 @@
+{
+  "name": "Dice Seat",
+  "short_name": "Dice Seat",
+  "description": "オンラインTRPGの卓、空席、候補日時を一枚の募集札に。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e8dcc5",
+  "theme_color": "#202431",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

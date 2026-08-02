@@ -141,7 +141,7 @@ describe("Dice Seat", () => {
 
     expect(health.status).toBe(200);
     expect(await health.json()).toMatchObject({ ok: true, service: "dice-seat" });
-    expect(await sitemap.text()).toContain("https://dice-seat.yusuke8h.workers.dev/create");
+    expect(await sitemap.text()).toContain("https://dice-seat.yhay81.com/create");
   });
 
   it("returns a noindex branded 404", async () => {

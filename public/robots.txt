@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /manage/
 
-Sitemap: https://dice-seat.yusuke8h.workers.dev/sitemap.xml
+Sitemap: https://dice-seat.yhay81.com/sitemap.xml

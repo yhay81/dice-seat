@@ -3,7 +3,7 @@ export const PRODUCT = {
   description: "オンラインTRPGの卓、空席、候補日時を一枚の募集札に。",
   listingLifetimeDays: 14,
   name: "Dice Seat",
-  origin: "https://dice-seat.yusuke8h.workers.dev",
+  origin: "https://dice-seat.yhay81.com",
   repository: "https://github.com/yhay81/dice-seat",
 } as const;
 

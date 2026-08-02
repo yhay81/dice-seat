@@ -40,10 +40,13 @@ function getClientId() {
   return id;
 }
 
+const qaMode = navigator.webdriver || new URLSearchParams(location.search).has("qa");
+
 function apiHeaders(extra = {}) {
   return {
     "Content-Type": "application/json",
     "X-Dice-Client": getClientId(),
+    "X-Dice-QA": qaMode ? "1" : "0",
     ...extra,
   };
 }
